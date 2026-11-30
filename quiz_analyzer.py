@@ -1,3 +1,7 @@
+# CAHLEIN LOUISE P. DELMAS
+# 8 - SAMPAGUITA
+# QUIZ ANALYZER
+
 quiz1 = int(input("Enter quiz 1 score: "))
 quiz2 = int(input("Enter quiz 2 score: "))
 quiz3 = int(input("Enter quiz 3 score: "))
