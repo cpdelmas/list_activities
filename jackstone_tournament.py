@@ -1,11 +1,16 @@
+# CAHLEIN LOUISE P. DELMAS
+# 8 - SAMPAGUITA
+# JACKSTONE TOURNAMENT
+
+
 def get_valid_score(prompt):
   while True:
     try:
       score = int(input(prompt))
-      if 0 <= score <= 100:
+      if 0 <= score <= 10:
         return score
       else:
-        print("Invalid score. Please enter a score between 0 and 100.")
+        print("Invalid score. Please enter a score between 0 and 10.")
     except ValueError:
       print("Invalid input. Please enter a valid integer.")
 
@@ -22,7 +27,7 @@ def get_valid_index(prompt, max_index):
       print("Invalid input. Please enter a valid integer.")
 
 scores = []
-print("Please enter 5 initial scores (0-100):")
+print("Please enter 5 initial scores (0-10):")
 for i in range(5):
   valid_score = get_valid_score(f"Enter score #{i + 1}: ")
   scores.append(valid_score)
@@ -31,18 +36,18 @@ original_scores = scores.copy()
 
 while True:
   print("--- SCORE MANAGEMENT MENU ---")
-  print("1. Display Scores")
-  print("2. Add Score")
-  print("3. Insert Score")
-  print("4. Remove Score")
-  print("5. Remove Last Score")
-  print("6. Search Score")
-  print("7. Generate Statistics")
-  print("8. Sort Scores")
-  print("9. Reverse Scores")
-  print("10. Clear Scores")
-  print("11. Restore Original Scores")
-  print("12. Exit")
+  print("[1] Display Scores")
+  print("[2] Add Score")
+  print("[3] Insert Score")
+  print("[4] Remove Score")
+  print("[5] Remove Last Score")
+  print("[6] Search Score")
+  print("[7] Generate Statistics")
+  print("[8] Sort Scores")
+  print("[9] Reverse Scores")
+  print("[10] Clear Scores")
+  print("[11] Restore Original Scores")
+  print("[12] Exit")
 
   choice = input("Enter your choice (1-12): ").strip()
 
